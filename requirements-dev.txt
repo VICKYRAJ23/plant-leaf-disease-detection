@@ -1,0 +1,8 @@
+# CI set: CPU-only TensorFlow, no dataset download.
+tensorflow-cpu>=2.20
+scikit-learn>=1.5
+matplotlib>=3.8
+numpy>=1.26
+pillow>=10
+pytest>=8
+ruff>=0.6
