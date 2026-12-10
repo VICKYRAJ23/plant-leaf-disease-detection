@@ -110,4 +110,4 @@ The tests build both models on tiny inputs and check preprocessing, label format
 
 ## Author
 
-**Vicky Raj** · [LinkedIn](https://www.linkedin.com/in/vickyraj-ai) · [GitHub](https://github.com/VICKYRAJ23)
+**Vicky Kumar** · [LinkedIn](https://www.linkedin.com/in/vickyraj-ai) · [GitHub](https://github.com/VICKYRAJ23)
